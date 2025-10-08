@@ -1,0 +1,21 @@
+{
+    "sqltools.connections": [
+        {
+            "mysqlOptions": {
+                "authProtocol": "default",
+                "enableSsl": "Disabled"
+            },
+            "ssh": "Disabled",
+            "previewLimit": 200,
+            "server": "localhost",
+            "port": 3306,
+            "driver": "MySQL",
+            "name": "madepro_db",
+            "database": "madepro_db",
+            "username": "Kerith",
+            "connectionTimeout": 60,
+            "group": "MySQL",
+            "askForPassword": true
+        }
+    ]
+}
